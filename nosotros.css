@@ -1,0 +1,155 @@
+* { 
+  box-sizing: border-box;
+}
+
+body { 
+    background-color: #a7eabf; 
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400; 
+    margin: 0;
+}
+
+.contenedor-header { 
+  background-color: #FF7F50;
+  border-bottom: 2px solid white;
+  text-align: center;         
+  padding:2px 0;  
+  width: 68%; 
+  margin: 0 auto;
+}
+
+.contenedor-header img { 
+  width: 73px; 
+  height: 66px; 
+  margin: 0; 
+  position: relative; 
+  top: 4px;
+} 
+
+.logo-edit { 
+    opacity: 0;               
+    transition: opacity 2s ease
+}
+
+body.loaded .logo-edit{
+  opacity: 1;               
+} 
+
+nav { 
+   display: flex; 
+   justify-content: center; 
+   gap: 9px;
+
+} 
+
+nav a {  
+    font-family: 'Montserrat', sans-serif;
+    display: inline-block;
+    text-decoration: none; 
+    font-weight: bold;
+    color: white;
+    transition: color 0.3s ease;
+    font-size: 25px; 
+    border-right: 2px solid white; 
+    padding: 8px 20px; 
+    text-align: center;
+}  
+
+nav a:hover { 
+    color: #8FCCF7; 
+    background-color: rgba(255,165,0,0.15);
+    border-radius: 5px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}  
+
+nav a:last-child { 
+    border-right: none;
+}
+
+main { 
+  padding: 50px 5%; 
+  color: #333;
+} 
+
+.nosotros-intro { 
+  margin-bottom: 40px;
+} 
+
+.nosotros-intro .imagen-derecha {
+  position: absolute;  
+  top: 210px;         
+  right: 103px;           
+  max-width: 700px;   
+  width: 670px;
+  height: 490px;        
+  border-radius: 5px;
+} 
+
+.nosotros-intro h2 { 
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-weight: 700;
+} 
+
+.nosotros-intro p { 
+  font-size: 18px; 
+  line-height: 1.6; 
+  max-width: 800px; 
+} 
+
+.mision-vision { 
+  margin-bottom: 40px;
+} 
+
+.mision, .vision {     
+  max-width: 800px;    
+  text-align: left;
+} 
+
+.mision h3, .vision h3 { 
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-weight: 700;
+} 
+
+.mision p, .vision p { 
+  font-size: 18px; 
+  line-height: 1.6; 
+  max-width: 800px;
+  margin: 0;
+} 
+
+.valores { 
+  max-width: 800px; 
+  text-align: left;
+} 
+
+.valores h3 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  font-weight: 700;
+} 
+
+.valores li {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+} 
+
+.resaltar { 
+  color: #3E41A5; 
+  font-weight: 700;
+} 
+
+.resaltar-2 { 
+  color: black; 
+  font-weight: 800;
+} 
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #d8bdbd; 
+  padding-top: 10px;
+  font-size: 14px;
+}

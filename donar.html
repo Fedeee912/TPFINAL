@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="donar.css"> 
+     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet"> 
+    
+</head>
+<body>
+    <header>
+     <div class="contenedor-header"> 
+     <img src="pelotalogo-removebg-preview.png" alt="Logo" class="logo-edit"> 
+       <nav> 
+       <a href="index.html">Inicio</a> 
+       <a href="nosotros.html">Nosotros</a>  
+       <a href="proyectos.html">Nuestros proyectos</a> 
+       <a href="donar.html">Como involucrarte</a>    
+       <a href="contactar.html">Contactos</a>
+      </nav>  
+      </div>  
+     </header>  
+   <section class="donaciones">
+     <h2>Calculá tu donación</h2>
+      <p>Ingresá un monto para ver cuánto impacto podés generar!</p>  
+
+   <form id="donationForm">
+     <label for="monto">Monto a donar (ARS):</label>
+     <input type="number" id="monto" name="monto" placeholder="Ej: 1500" required>
+     
+    <p><strong>Elegí tu método de pago:</strong></p>
+    <label>
+      <input type="radio" name="metodo" value="Tarjeta">  Tarjeta
+    </label>
+    <label>
+     <input type="radio" name="metodo" value="Transferencia">  Transferencia
+    </label>
+    <label>
+     <input type="radio" name="metodo" value="Mercado Pago">  Mercado Pago
+    </label>
+    <label>
+     <input type="radio" name="metodo" value="Efectivo">  Efectivo
+    </label>
+     <button type="submit">Calcular impacto</button>
+    </form>
+
+    <div id="resultado"></div>
+
+   </section> 
+   <div class="footer">
+     <p>© Pelota Solidaria. Todos los derechos reservados.</p>
+     <p>Llevando al fútbol a todos lados.</p>
+    </div>
+  </footer>
+
+    <script>
+   document.getElementById("donationForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const monto = parseFloat(document.getElementById("monto").value);
+    const resultado = document.getElementById("resultado");
+
+    if (isNaN(monto) || monto <= 0) {
+      resultado.innerHTML = "<p style='color:red;'>Por favor ingresá un monto válido 💰</p>";
+      return;
+    }
+    const remeras = Math.floor(monto / 1500);
+    const pelotas = Math.floor(monto / 3500);       
+    const botines = Math.floor(monto / 7000);    
+    
+    const metodo = document.querySelector('input[name="metodo"]:checked')?.value || "un método de pago";
+
+  resultado.innerHTML = `
+   <p>Con tu donación de <strong>$${monto}</strong> usando <strong>${metodo}</strong> estas ayudando a conseguir:</p>
+    <ul style="list-style:none; padding:0; text-align:left; display:inline-block;">
+     <li><img src="pelota.png" alt="Pelota" width="28" style="vertical-align:middle; margin-right:8px;"> ${pelotas} pelotas</li>
+     <li><img src="botines.png" alt="Botines" width="28" style="vertical-align:middle; margin-right:8px;"> ${botines} pares de botines</li>
+     <li><img src="remera.png" alt="Remera" width="28" style="vertical-align:middle; margin-right:8px;"> ${remeras} remeras deportivas</li>
+    </ul>
+ `;
+
+    resultado.style.opacity = "0";
+  setTimeout(() => {
+    resultado.style.transition = "opacity 0.6s ease";
+    resultado.style.opacity = "1";
+   }, 100);
+  }); 
+   
+    let metodoSeleccionado = "un método de pago";
+   document.querySelectorAll(".metodos-pago-botones button").forEach(btn => {
+   btn.addEventListener("click", () => {
+    metodoSeleccionado = btn.dataset.metodo;
+    });
+  } );
+  </script> 
+
+  <script>
+    window.addEventListener('load', () => {
+    document.body.classList.add('loaded');
+   });
+  </script>
+
+
+</body>
+</html>

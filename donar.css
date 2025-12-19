@@ -1,0 +1,154 @@
+* { 
+  box-sizing: border-box;
+}
+
+body { 
+    background-color: #a7eabf; 
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400; 
+    margin: 0;
+}
+
+.contenedor-header { 
+  background-color: #FF7F50;
+  border-bottom: 2px solid white;
+  text-align: center;         
+  padding:2px 0;  
+  width: 68%; 
+  margin: 0 auto;
+}
+
+.contenedor-header img { 
+  width: 73px; 
+  height: 66px; 
+  margin: 0; 
+  position: relative; 
+  top: 4px;
+}
+
+.logo-edit { 
+    opacity: 0;               
+    transition: opacity 2s ease
+}
+
+body.loaded .logo-edit{
+  opacity: 1;               
+}  
+
+nav { 
+   display: flex; 
+   justify-content: center; 
+   gap: 9px;
+
+} 
+
+nav a {  
+    font-family: 'Montserrat', sans-serif;
+    display: inline-block;
+    text-decoration: none; 
+    font-weight: bold;
+    color: white;
+    transition: color 0.3s ease;
+    font-size: 25px; 
+    border-right: 2px solid white; 
+    padding: 8px 20px; 
+    text-align: center;
+}  
+
+nav a:hover { 
+    color: #8FCCF7; 
+    background-color: rgba(255,165,0,0.15);
+    border-radius: 5px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}  
+
+nav a:last-child { 
+    border-right: none;
+}
+
+.donaciones {
+  text-align: center;
+  background-color: #fff;
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.donaciones h2 {
+  color: #FF7F50;
+  font-size: 28px;
+  margin-bottom: 10px;
+} 
+
+#donationForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  margin-top: 10px;
+} 
+
+#donationForm input[type="number"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.metodos-pago label {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  text-align: left;  
+  width: 200px;
+} 
+
+#donationForm button {
+  background-color:  #f39975;
+  color: white;
+  font-size: 20px;
+  font-weight: bolder;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#donationForm button:hover {
+  background-color: #e45f24;
+  transform: translateY(-2px);
+} 
+
+#resultado {
+  opacity: 0;                     
+  transition: opacity 0.6s ease;  
+  text-align: center;             
+  margin-top: 20px;               
+  color: #333;         
+} 
+
+#resultado img {
+  width: 35px;
+  height: 35px; 
+  border-radius: 50%; 
+  padding: 4px;
+  margin-right: 8px; 
+} 
+
+.footer {
+  text-align: center;
+  margin-top: 12px;
+  border-top: 1px solid #d8bdbd; 
+  padding-bottom: 5px;
+  font-size: 14px;  
+  margin-bottom: 5px;
+} 
+
+.footer p { 
+  margin-bottom: 2px;
+}

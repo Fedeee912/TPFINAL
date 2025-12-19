@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="contactar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+    <title>Document</title>
+</head>
+<body>
+    <header>
+     <div class="contenedor-header"> 
+     <img src="pelotalogo-removebg-preview.png" alt="Logo" class="logo-edit"> 
+       <nav> 
+       <a href="index.html">Inicio</a> 
+       <a href="nosotros.html">Nosotros</a>  
+       <a href="proyectos.html">Nuestros proyectos</a> 
+       <a href="donar.html">Como involucrarte</a>    
+       <a href="contactar.html">Contactos</a>
+      </nav>  
+      </div> 
+     </header>  
+ <section class="contacto">
+  <h2>Contacto</h2>
+  <p>Podés comunicarte con nosotros para donaciones, consultas o colaborar como voluntario. ¡Involucrate y pasa a la acción!</p> 
+
+   <form id="contactForm">
+     <label for="nombre">Nombre completo:</label>
+     <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+     <label for="email">Correo electrónico:</label>
+     <input type="email" id="email" name="email" placeholder="tuemail@ejemplo.com" required>
+
+     <label for="asunto">Asunto:</label>
+     <input type="text" id="asunto" name="asunto" placeholder="Motivo del mensaje" required>
+
+     <label for="mensaje">Mensaje:</label>
+     <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu mensaje acá..." required></textarea>
+
+     <button type="submit">Enviar mensaje</button>
+   </form>   
+  </section>
+  
+  <aside class="redes">
+      <h3>Seguinos en nuestras redes</h3>
+      <div class="iconos-redes">
+        <a href="https://www.instagram.com/solidariapelota?igsh=NngzMDBnOTIwOHJw"> Instagram</a>
+          <img src="instagram.png" alt="Logo Instagram">
+      </div>
+  </aside> 
+
+  <div class="footer">
+    <p>© Pelota Solidaria. Todos los derechos reservados.</p>
+    <p>Llevando al fútbol a todos lados.</p>
+  </div>
+</footer>
+
+ <script> 
+   document.getElementById('contactForm').addEventListener('submit', function(e) {
+     e.preventDefault();
+
+     const modal = document.createElement('div');
+     modal.innerHTML = "<h2>Gracias por contactarte con Pelota Solidaria!</h2><p>Te contactaremos en breve.</p>";
+    
+     Object.assign(modal.style, {
+      position: "fixed",
+      top: "50%",
+      left: "50%",
+      transform: "translate(-50%, -50%)",
+      backgroundColor: "#FF7F50",
+      color: "white",
+      padding: "20px 40px",
+      borderRadius: "8px",
+      boxShadow: "0 4px 12px rgba(0, 0, 0, 0.3)",
+      zIndex: "1000",
+      textAlign: "center"
+    });
+
+    document.body.appendChild(modal);
+    setTimeout(() => modal.remove(), 3000);
+  });
+ </script>
+
+ 
+ <script>
+   window.addEventListener('load', () => {
+    document.body.classList.add('loaded');
+   });
+  </script>
+
+
+</body>
+</html>

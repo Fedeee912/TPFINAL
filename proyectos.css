@@ -1,0 +1,131 @@
+* { 
+  box-sizing: border-box;
+}
+
+body { 
+    background-color: #a7eabf; 
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400; 
+    margin: 0;
+}
+
+.contenedor-header { 
+  background-color: #FF7F50;
+  border-bottom: 2px solid white;
+  text-align: center;         
+  padding: 0;  
+  line-height: 1; 
+  width: 68%; 
+  margin: 0 auto;
+} 
+
+.contenedor-header img { 
+  width: 73px; 
+  height: 70px; 
+  display: block;
+  margin: 0 auto;
+}
+
+.logo-edit { 
+    opacity: 0;               
+    transition: opacity 2s ease
+}
+
+body.loaded .logo-edit{
+  opacity: 1;               
+}  
+
+nav { 
+   display: flex; 
+   justify-content: center; 
+   gap: 12px;
+   margin-top: 2px;
+} 
+
+nav a {  
+    font-family: 'Montserrat', sans-serif;
+    display: inline-block;
+    text-decoration: none; 
+    font-weight: bold;
+    color: white;
+    transition: color 0.3s ease;
+    font-size: 25px; 
+    border-right: 2px solid white; 
+    padding: 5px 12px; 
+    text-align: center;
+}  
+
+nav a:hover { 
+    color: #8FCCF7; 
+    background-color: rgba(255,165,0,0.15);
+    border-radius: 5px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}   
+
+nav a:last-child { 
+    border-right: none;
+}
+
+.banner-proyectos { 
+  width: 100%; 
+  margin: 0;
+} 
+
+.banner-proyectos img { 
+  max-height: 580px;
+  object-fit: contain; 
+  display: block; 
+  width: 100%; 
+  margin-bottom: 0; 
+  border-radius: 5px;
+} 
+
+.contenedor-proyectos { 
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 0px; 
+  padding: 0px 5% 0px 5%;  
+  margin: 0;
+} 
+
+.proyecto-1,
+.proyecto-2,
+.proyecto-3  { 
+  flex: 1; 
+  min-width: 250px; 
+  font-size: 17px;
+  line-height: 1.5;
+  max-height: 380px;
+  padding: 30px 20px; 
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2); 
+  text-align: center; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+} 
+
+.proyecto-1:hover,
+.proyecto-2:hover,
+.proyecto-3:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+} 
+
+.proyecto-1 { 
+  background-color: #f8a898;  #FA705E
+} 
+ 
+
+.proyecto-2 { 
+  background-color: rgb(163, 217, 245); 
+} 
+
+.proyecto-3 { 
+  background-color: #5F71FA;   
+} 
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #d8bdbd; 
+  padding-top: 10px;
+  font-size: 14px; 
+}

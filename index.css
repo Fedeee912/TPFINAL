@@ -1,0 +1,147 @@
+body { 
+    background-color: #a7eabf; 
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 400;
+}
+
+.contenedor-header { 
+    background-color:#FF7F50 ; 
+    max-width: 1200px;
+    margin: 0;
+    display: flex; 
+    flex-direction: column; 
+    align-items: flex-start;
+    padding: 12px 26px; 
+    padding-bottom: 20px; 
+    gap: 0; 
+    border-bottom: 2px solid white;
+}  
+
+.logo-container { 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 7px; 
+} 
+
+.logo-container img { 
+    width: 68px; 
+    height: 68px;     
+}  
+
+.logo-edit { 
+    opacity: 0;               
+    transition: opacity 2s ease
+}
+
+body.loaded .logo-edit{
+  opacity: 1;               
+} 
+
+.logo { 
+    color: white;
+    font-size: 33px;
+    margin: 0; 
+    padding-bottom: 5px; 
+    width: 100%; 
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700; 
+    letter-spacing: 1px;
+}
+
+nav { 
+    display: inline-flex; 
+    justify-content: flex-start;  
+    padding-left: 20px; 
+}
+
+nav a { 
+    display: inline-block;
+    text-decoration: none; 
+    font-weight: bold;
+    color: white;
+    transition: color 0.3s ease;
+    font-size: 25px; 
+    border-right: 2px solid white; 
+    padding: 8px 20px; 
+    text-align: center;
+} 
+
+nav a:hover { 
+    color: #8FCCF7; 
+    background-color: rgba(255,165,0,0.15);
+    border-radius: 5px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+nav a:last-child { 
+    border-right: none;
+}
+
+.banner { 
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 10px 0;
+} 
+ 
+.imagen-izquierda { 
+    width: 75%; 
+    border-radius: 8px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 0px;
+}  
+
+.imagen-principal { 
+    width: 100%; 
+    height: 590px; 
+    object-fit: cover; 
+    border-radius: 8px;
+}
+
+.cuadrada-container { 
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+} 
+
+.imagen-cuadrada { 
+    width: 500px; 
+    height: 500px; 
+    object-fit: cover;
+    border-radius: 8px;
+} 
+
+.eslogan { 
+    width: 96%; 
+    padding: 10px; 
+    background-color:#FF7F50; 
+    color: white; 
+    font-weight: bold; 
+    font-size: 28px;
+    text-align: center; 
+    border-radius: 2px; 
+    margin: 0;
+} 
+
+.frase-principal { 
+    width: 98.5%; 
+    padding: 10px; 
+    background-color:#FF7F50; 
+    color: white; 
+    font-weight: bold; 
+    font-size: 28px;
+    text-align: center; 
+    border-radius: 2px; 
+    margin: 0;
+} 
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #d8bdbd; 
+  padding-top: 10px;
+  font-size: 14px;
+}
